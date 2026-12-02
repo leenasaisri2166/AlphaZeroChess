@@ -1,0 +1,19 @@
+{
+    "duplicate_games_removed": 0,
+    "replay_buffer_limit": 10000,
+    "training": {
+        "positions": 403,
+        "games": 1,
+        "win_positions": 0,
+        "draw_positions": 403,
+        "loss_positions": 0
+    },
+    "validation": {
+        "positions": 289,
+        "games": 1,
+        "win_positions": 0,
+        "draw_positions": 289,
+        "loss_positions": 0
+    },
+    "game_overlap": 0
+}
