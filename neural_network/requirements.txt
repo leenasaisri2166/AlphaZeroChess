@@ -1,0 +1,4 @@
+torch>=2.5.0
+python-chess>=1.999
+numpy>=1.26
+matplotlib>=3.8
