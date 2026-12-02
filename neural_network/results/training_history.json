@@ -1,0 +1,37 @@
+{
+    "device": "cpu",
+    "source_checkpoint": "C:\\Users\\leena\\.gemini\\antigravity\\playground\\AlphaZeroChess\\neural_network\\checkpoints\\initial_model.pt",
+    "candidate_checkpoint": "C:\\Users\\leena\\.gemini\\antigravity\\playground\\AlphaZeroChess\\neural_network\\checkpoints\\candidate_model.pt",
+    "training_positions": 403,
+    "validation_positions": 289,
+    "baseline_validation": {
+        "total_loss": 9.925340167378884,
+        "policy_loss": 9.925271169537078,
+        "value_loss": 6.895056631006263e-05,
+        "policy_accuracy": 0.0,
+        "value_mae": 0.007382159458093062
+    },
+    "best_validation_loss": 9.695262984833503,
+    "total_training_seconds": 6.6622807999374345,
+    "history": [
+        {
+            "epoch": 1,
+            "global_epoch": 1,
+            "training": {
+                "total_loss": 9.819377648327546,
+                "policy_loss": 9.815150502301918,
+                "value_loss": 0.004227106522773936,
+                "policy_accuracy": 0.004962779156327543,
+                "value_mae": 0.03829209158941179
+            },
+            "validation": {
+                "total_loss": 9.695262984833503,
+                "policy_loss": 9.69491125720595,
+                "value_loss": 0.00035178388017471934,
+                "policy_accuracy": 0.0,
+                "value_mae": 0.010486012788740822
+            },
+            "seconds": 5.3807789999991655
+        }
+    ]
+}

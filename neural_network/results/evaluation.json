@@ -1,0 +1,23 @@
+{
+    "wins": 0,
+    "draws": 0,
+    "losses": 0,
+    "truncated": 2,
+    "completed_games": 0,
+    "win_rate": null,
+    "match_score": null,
+    "relative_elo": null,
+    "completion_rate": 0.0,
+    "acceptance_threshold": 0.55,
+    "candidate_accepted": false,
+    "reasons": [
+        "Insufficient completed games",
+        "No decisive games",
+        "Evaluation contains truncated games",
+        "Candidate score below acceptance threshold",
+        "Training quality and diverse paired openings have not been verified"
+    ],
+    "candidate": "neural_network/checkpoints/candidate_model.pt",
+    "incumbent": "neural_network/checkpoints/initial_model.pt",
+    "promoted": false
+}
