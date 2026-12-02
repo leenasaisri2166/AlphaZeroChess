@@ -1,0 +1,132 @@
+cabal-version: 2.4
+name: alphazero-chess
+version: 0.1.0.0
+build-type: Simple
+
+library
+    hs-source-dirs: src
+    exposed-modules:
+        Chess.Types
+        Chess.Board
+        Chess.Move
+        Chess.Attack
+        Chess.Rules
+        Chess.GameState
+        AI.MCTS
+        AI.NeuralBridge
+        AI.NeuralPUCT
+        AI.SelfPlay
+        AI.Arena
+    build-depends:
+        base >=4.14 && <5,
+        array,
+        aeson,
+        bytestring,
+        process,
+        containers,
+        random
+    default-language: Haskell2010
+
+executable alphazero-chess
+    main-is: Main.hs
+    hs-source-dirs: app
+    build-depends:
+        base >=4.14 && <5,
+        alphazero-chess,
+        time
+    default-language: Haskell2010
+
+test-suite alphazero-chess-test
+    type: exitcode-stdio-1.0
+    main-is: Spec.hs
+    hs-source-dirs: test
+    build-depends:
+        base >=4.14 && <5,
+        array,
+        alphazero-chess
+    default-language: Haskell2010
+
+test-suite mcts-test
+    type: exitcode-stdio-1.0
+    main-is: MCTSSpec.hs
+    hs-source-dirs: test
+    build-depends:
+        base >=4.14 && <5,
+        array,
+        alphazero-chess
+    default-language: Haskell2010
+
+test-suite bridge-test
+    type: exitcode-stdio-1.0
+    main-is: BridgeSpec.hs
+    hs-source-dirs: test
+    build-depends:
+        base >=4.14 && <5,
+        alphazero-chess
+    default-language: Haskell2010
+
+test-suite neural-puct-test
+    type: exitcode-stdio-1.0
+    main-is: NeuralPUCTSpec.hs
+    hs-source-dirs: test
+    build-depends:
+        base >=4.14 && <5,
+        alphazero-chess
+    default-language: Haskell2010
+
+test-suite selfplay-test
+    type: exitcode-stdio-1.0
+    main-is: SelfPlaySpec.hs
+    hs-source-dirs: test
+    build-depends:
+        base >=4.14 && <5,
+        alphazero-chess,
+        array,
+        random,
+        aeson,
+        bytestring,
+        directory
+    default-language: Haskell2010
+
+executable selfplay
+    main-is: SelfPlayMain.hs
+    hs-source-dirs: app
+    build-depends:
+        base >=4.14 && <5,
+        alphazero-chess,
+        directory,
+        filepath,
+        random,
+        time
+    default-language: Haskell2010
+
+executable arena
+    main-is: ArenaMain.hs
+    hs-source-dirs: app
+    build-depends:
+        base >=4.14 && <5,
+        alphazero-chess,
+        aeson,
+        bytestring,
+        directory,
+        filepath
+    default-language: Haskell2010
+
+executable engine-server
+    main-is: EngineServerMain.hs
+    hs-source-dirs: app
+    build-depends:
+        base >=4.14 && <5,
+        alphazero-chess,
+        aeson,
+        bytestring
+    default-language: Haskell2010
+
+test-suite arena-test
+    type: exitcode-stdio-1.0
+    main-is: ArenaSpec.hs
+    hs-source-dirs: test
+    build-depends:
+        base >=4.14 && <5,
+        alphazero-chess
+    default-language: Haskell2010

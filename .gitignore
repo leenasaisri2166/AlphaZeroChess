@@ -1,0 +1,21 @@
+# Python environments and caches
+**/venv/
+**/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Haskell build output
+.stack-work/
+dist-newstyle/
+
+# Frontend dependencies and build output
+**/node_modules/
+frontend/dist/
+
+# Local configuration and operating-system files
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
